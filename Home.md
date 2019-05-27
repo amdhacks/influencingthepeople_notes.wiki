@@ -1,0 +1,14 @@
+Welcome to the influencingthepeople_notes wiki!
+
+1. **Arab Spring**-Young people were out to motivate many for this movement.
+2. **How can you influence**-Even when you don't have the authority,how can you influence?
+3. **Types of Power**-
+        1. Reward Power
+        2. Coercive Power
+        3. Legitimate Power
+        4. Referent Power: Personal connection or identification
+        5. Expert Power
+        6. Information Power
+
+
+     
