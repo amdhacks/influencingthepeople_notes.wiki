@@ -11,4 +11,4 @@ Welcome to the influencingthepeople_notes wiki!
         6. Information Power
 
 
-     
+  
