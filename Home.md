@@ -11,4 +11,7 @@ Welcome to the influencingthepeople_notes wiki!
         6. Information Power
 
 
+**What is Power**:The max potential of A to influence another person B
+
+
   
