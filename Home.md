@@ -12,6 +12,21 @@ Welcome to the influencingthepeople_notes wiki!
 
 
 **What is Power**:The max potential of A to influence another person B
+** Power is relative** . Its contextual 
+** Power can be perceptional** and it can **actual** in reality
+
+**How can we build Power** ? Actual and Perceptional
+
+**Benefits of a Power**
+Enables action and pro activity-When team members wait for their to boss to direct them on a particular task
+
+
+
+
+
+
+
+
 
 
   
