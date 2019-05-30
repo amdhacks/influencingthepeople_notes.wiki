@@ -20,10 +20,12 @@ Welcome to the influencingthepeople_notes wiki!
 **Benefits of a Power**
 Enables action and pro activity-When team members wait for their to boss to direct them on a particular task
 
+**The dark side of Power**
 
-
-
-
+* If not used responsibly,it can prove destructive to growth of an entity/organisation/team. I think,that's why they say,with great power comes great responsibility
+* Can lead to overconfidence
+* Willingness to take advice goes down
+* Power makes people self-focused-communication is one way and teams perform worse
 
 
 
