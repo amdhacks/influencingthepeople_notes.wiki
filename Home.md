@@ -27,6 +27,24 @@ Enables action and pro activity-When team members wait for their to boss to dire
 * Willingness to take advice goes down
 * Power makes people self-focused-communication is one way and teams perform worse
 
+**Structural Bases of Power**:
+*Legitimate Power: You make people aware that you have power using symbols. For example-Military & Police,Business Cards showing your credentials reinforcing the authority
+*Reward:Emphasize connection to higher power individuals. Expand concept of rewards(non monetary)-benefit when people need them,
+*Coercion: Avoid coercion or manipulation is simply not recommended for long term games.
+
+
+**Strategy to build Personal Power**:
+*Figure out the key areas of expertise required in organisation, then make it public. For examples-Doctors show MD in their business cards. This shows expertise. Communicating this ability is important
+*Develop your persuasion capability. Craft your information to persuade. What is sequence of that story and it resonates with people.
+*Become broker of information in your social groups/organisation
+* Develop your charisma-It can be learnt.
+
+**Strategy to build Cognitive Power**: This means how do you feel about yourself.
+*Priming: Shape your mind.
+1. Engage in open body posture-You will feel powerful.
+2. Keep checking your body posture(reminders)
+3. Recall an instance in which you felt you had power-This feeling of powerful throws out powerful signal outside
+*Belief: Challenge the beliefs and stereotypes. 
 
 
 
